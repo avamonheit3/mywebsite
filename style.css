@@ -1,7 +1,476 @@
+
+.henny-penny-regular {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.mystery-quest-regular {
+  font-family: "Mystery Quest", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sigmar-regular {
+  font-family: "Sigmar", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bentham-regular {
+  font-family: "Bentham", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
 html, body {
   margin: 0;
   padding: 0;
+  background-image: url("background.jpeg");
+  background-size: 200px;
+  background-repeat: repeat;
+  background-attachment: fixed;
 }
+
 canvas {
   display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto !important;
+}
+
+h1{
+  background-image: url("header.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.286);
+  color: rgb(200, 3, 160);
+  font-family: "Henny Penny", system-ui;
+  padding: 60px 20px;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+h2{
+  background-image: url("header2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.368);
+  color: rgb(206, 48, 148);
+  font-family: "Mystery Quest", system-ui;
+  padding: 10px;
+  text-align: center;
+}
+
+h3{
+  color: rgb(206, 48, 148);
+  font-family: "Henny Penny", system-ui;
+}
+
+p{
+  color: rgb(4, 121, 80);
+  font-family: "Bentham", serif;
+}
+
+a{
+  color: rgb(4, 121, 80);
+  font-family: "Bentham", serif;
+}
+
+a:hover{
+  color: rgb(221, 245, 159);
+}
+
+ul {
+  list-style: none;
+  padding-left: 1.2em;
+}
+
+img {
+  padding: 8px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+  min-height: 100vh;
+
+  background-color: rgb(201, 214, 167);
+  background-image: url("backgroundimg.jpeg");
+  background-blend-mode: soft-light;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+}
+
+#booking {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+#booking a {
+  display: inline-block;
+  background-color: pink;
+  color: rgb(206, 48, 148);
+  border: 2px solid rgb(206, 48, 148);
+  padding: 15px;
+  text-decoration: none;
+}
+
+#booking a:hover {
+  background-color: rgb(206, 48, 148);
+  color: pink;
+}
+
+.site-footer {
+  text-align: center;
+  border-top: 1px dashed rgb(206, 48, 148);
+  padding-top: 10px;
+  font-size: 12px;
+}
+
+.site-footer p {
+  margin: 5px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-image: url("header2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.368);
+  padding: 15px;
+  list-style: none;
+  margin-top: 0;
+}
+
+.menu a {
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.home-photo {
+  display: block;
+  margin: auto;
+  background-image: url("header2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.286);
+  border: 5px ridge rgb(206, 48, 148);
+}
+
+.home-photo:hover {
+  transform: rotate(-3deg);
+}
+
+.featured-client {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.photo-viewer {
+  width: 50%;
+  background-image: url("Assets/fur.jpeg");
+  background-size: cover;
+  background-position: center;
+  border: 5px ridge hotpink;
+  padding: 40px 10px 10px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+}
+
+#client-name {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  margin: 0;
+
+  background-image: url("tape.png");
+  background-size: 100% 100%;
+
+  width: 180px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: rgb(221, 245, 159);
+  font-size: 18px;
+  text-transform: uppercase;
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+
+#featured-photo {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  padding: 0;
+  border: none;
+}
+
+.photo-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+.photo-controls button {
+  background: none;
+  border: none;
+  color: rgb(206, 48, 148);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.photo-controls button:hover {
+  color: rgb(221, 245, 159);
+}
+
+.client-comments {
+  flex: 1;
+  min-width: 0;
+  background-image: url("speechbubble.png");
+  background-size: 100% 120px;
+  background-repeat: no-repeat;
+  padding: 35px 60px;
+}
+
+.client-comments h3 {
+  color: rgb(206, 48, 148);
+  margin: 0;
+  text-align: center;
+}
+
+#client-quote {
+  margin-top: 70px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.client-list {
+  background-image: url("header2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.286);
+  margin-top: 20px;
+}
+
+.client-list h3 {
+  background-color: rgb(206, 48, 148);
+  color: rgb(221, 245, 159);
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+}
+
+#client-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  padding: 15px;
+  text-align: center;
+}
+
+#client-thumbnails button {
+  background: none;
+  border: none;
+  padding: 0;
+  min-width: 0;
+  cursor: pointer;
+}
+
+#client-thumbnails img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  padding: 0;
+  border: 2px solid rgb(206, 48, 148);
+  box-sizing: border-box;
+}
+
+#client-thumbnails img:hover {
+  transform: rotate(-3deg);
+  border-color: rgb(221, 245, 159);
+}
+
+#client-thumbnails p {
+  margin: 5px;
+}
+
+.verse {
+  position: relative;
+  margin: 40px 0;
+  padding: 20px;
+}
+
+.paper {
+  display: inline-block;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  background-color: rgb(252, 247, 232);
+  color: rgb(200, 3, 160);
+  padding: 6px 12px;
+  margin: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.collage-photo {
+  width: 250px;
+  border: 8px solid rgb(255, 182, 213);
+  transform: rotate(5deg);
+  padding: 0;
+}
+
+.albert {
+  font-family: "Henny Penny", cursive;
+  font-size: 30px;
+  color: rgb(255, 20, 147);
+  text-align: center;
+}
+
+.albert p {
+  margin: 12px 0;
+  color: rgb(200, 3, 160);
+}
+
+.albert-before {
+  width: 250px;
+  border: 8px solid rgb(252, 247, 232);
+  transform: rotate(-6deg);
+  margin: 20px;
+  padding: 0;
+  filter: sepia(60%) hue-rotate(290deg) saturate(150%);
+}
+
+.albert-after {
+  width: 250px;
+  border: 8px solid rgb(255, 182, 213);
+  transform: rotate(5deg);
+  margin: 20px;
+  padding: 0;
+}
+
+#albert-after {
+  margin-top: -50px;
+  margin-left: 100px;
+}
+
+.snip-button {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  background-color: rgb(252, 247, 232);
+  color: rgb(255, 20, 147);
+  border: none;
+  padding: 10px 15px;
+  transform: rotate(-3deg);
+  cursor: pointer;
+}
+
+.snip-button:hover {
+  background-color: rgb(255, 192, 203);
+}
+
+.isaac-intro {
+  text-align: center;
+}
+
+.client-label {
+  display: inline-block;
+  background-color: rgb(255, 182, 213);
+  color: rgb(150, 30, 90);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+  padding: 15px 40px;
+  margin: 15px;
+}
+
+.client-label h3 {
+  font-family: "Mystery Quest", cursive;
+  font-size: 45px;
+  margin: 5px;
+}
+
+.isaac-photos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.polaroid {
+  background-image: url("header2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+  background-color: rgba(255, 192, 203, 0.286);
+  padding: 10px;
+  width: 200px;
+  box-shadow: 3px 4px 5px rgba(116, 1, 85, 0.2);
+}
+
+.polaroid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+.polaroid p {
+  font-family: "Henny Penny", cursive;
+  font-size: 20px;
+  color: rgb(200, 3, 160);
+  text-align: center;
+  margin: 10px 0;
+}
+
+.video-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.video-scroll .polaroid {
+  flex-shrink: 0;
+}
+
+.polaroid video {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.sticker {
+  position: absolute;
+  width: 100px;
+  z-index: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+  pointer-events: none;
 }
